@@ -1,7 +1,7 @@
 {
   "dealership": "Cam Clark Ford Richmond Ltd",
-  "generated_at": "2026-11-18T18:53:41",
-  "vehicle_count": 406,
+  "generated_at": "2026-12-10T11:36:10",
+  "vehicle_count": 411,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -21,6 +21,12 @@
       "name": "Used2021FordF-150XLT",
       "vin": "1FTEW1EP4MKD38821",
       "url": "https://willyml1979-dotcom.github.io/cam-clark-ford-richmond-ltd-mirror/used/45809ca0976f.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2021VolkswagenAtlas Cross Sport",
+      "vin": "1V2FC2CA8MC224590",
+      "url": "https://willyml1979-dotcom.github.io/cam-clark-ford-richmond-ltd-mirror/used/48dbc0bde9c4.html",
       "condition": "used"
     },
     {
@@ -48,6 +54,12 @@
       "condition": "used"
     },
     {
+      "name": "Used2022SubaruOutbackWilderness",
+      "vin": "4S4BTHTD7N3236854",
+      "url": "https://willyml1979-dotcom.github.io/cam-clark-ford-richmond-ltd-mirror/used/4a93a09e5796.html",
+      "condition": "used"
+    },
+    {
       "name": "Used2023FordBroncoBig Bend",
       "vin": "1FMDE5AH1PLB12654",
       "url": "https://willyml1979-dotcom.github.io/cam-clark-ford-richmond-ltd-mirror/used/51117e6bbb31.html",
@@ -63,6 +75,24 @@
       "name": "Used2023VolkswagenJetta GLI",
       "vin": "3VW1T7BU6PM041015",
       "url": "https://willyml1979-dotcom.github.io/cam-clark-ford-richmond-ltd-mirror/used/0ffb39491b89.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2024FordBronco SportBig Bend",
+      "vin": "3FMCR9B68RRE58094",
+      "url": "https://willyml1979-dotcom.github.io/cam-clark-ford-richmond-ltd-mirror/used/c70556e0deb3.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2024FordEscapeActive",
+      "vin": "1FMCU9GN5RUA78685",
+      "url": "https://willyml1979-dotcom.github.io/cam-clark-ford-richmond-ltd-mirror/used/c35120699e3d.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2024FordEscapePHEV",
+      "vin": "1FMCU0E17RUB27915",
+      "url": "https://willyml1979-dotcom.github.io/cam-clark-ford-richmond-ltd-mirror/used/7dc953e99c4f.html",
       "condition": "used"
     },
     {
